@@ -1,3 +1,10 @@
+## Jhipster for microservice development and deployment
+
+Ref : [Jhipster site](https://www.jhipster.tech/jhipster-uml/)
+
+Ref : [Jhipster microservice with various deployments](https://dzone.com/articles/develop-and-deploy-microservices-with-jhipster-1)
+
+Ref : [Jhipster microservice based for this page](https://medium.com/@deepu105/create-full-microservice-stack-using-jhipster-domain-language-under-30-minutes-ecc6e7fc3f77)
 
 Lets start checking the pre requities.
 
@@ -15,6 +22,8 @@ java version "1.8.0_131"
 Java(TM) SE Runtime Environment (build 1.8.0_131-b11)
 Java HotSpot(TM) 64-Bit Server VM (build 25.131-b11, mixed mode)`
 
+**Install gradle**
+`sudo apt install -y gradle`
 
 Hear development machine is a ubuntu machine.
 
@@ -43,3 +52,32 @@ Hear development machine is a ubuntu machine.
 **Launch the ap**
 `sudo jhipster import-jdl app.jdl`
 
+**This application wants java 1.8. if you have multiple java versions installed use following command to switch.**
+
+`sudo update-alternatives --config java`
+
+
+Use
+
+sudo update-alternatives --config java
+which lists all installed versions with current active one marked and provides dialog to switch:
+
+There are 3 choices for the alternative java (providing /usr/bin/java).
+
+Selection    Path...
+
+------------------------------------------------------------
+
+  0            /usr/lib/jvm/java-9-oracle/bin/java...
+
+* 1            /usr/lib/jvm/java-7-oracle/jre/bin/java...
+
+  2            /usr/lib/jvm/java-8-oracle/jre/bin/java...
+
+  3            /usr/lib/jvm/java-9-oracle/bin/java...
+
+Press <enter> to keep...[*], or type selection number: 
+Use
+
+`export JAVA_HOME="$(jrunscript -e 'java.lang.System.out.println(java.lang.System.getProperty("java.home"));')"
+to set $JAVA_HOME from current active version`
