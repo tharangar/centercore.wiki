@@ -21,3 +21,15 @@ when you generate them), that handle REST requests. They are stateless, and seve
 In the diagram below, the green components are specific to your application and the blue components provide
  its underlying infrastructure.
 
+
+![microservice architecute](https://github.com/tharangar/centercore/blob/master/DOCS/microservice.png)
+
+## More Details regarding microservice implementation using jhipster.
+
+`https://www.jhipster.tech/using-uaa/`
+
+
+
+
+
+
