@@ -34,6 +34,14 @@ Hear development machine is a ubuntu machine.
 **Check the version**
 `jhipster --version`
 
+**Start Building**
+
+`mkdir ecommerce && cd ecommerce`
+
+**Create the app.jdl**
+
+`nano app.jdl`
+
 
 
 **upgrade to swagger new versions**
@@ -81,3 +89,9 @@ Use
 
 `export JAVA_HOME="$(jrunscript -e 'java.lang.System.out.println(java.lang.System.getProperty("java.home"));')"
 to set $JAVA_HOME from current active version`
+
+
+### Once Application building is over then you have to start to deploy it with docker file.
+
+
+
