@@ -1,4 +1,5 @@
-`application {
+```
+application {
   config {
     baseName store,
     applicationType gateway,
@@ -171,4 +172,6 @@ enum NotificationType {
     EMAIL, SMS, PARCEL
 }
 
-microservice Notification with notification`
+microservice Notification with notification
+
+```
